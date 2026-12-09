@@ -1,0 +1,12 @@
+# Embeddings (transforma texto em vetores) - baixa modelo do Hugging Face
+sentence-transformers>=3.0.0
+
+# Banco vetorial local e persistente
+chromadb>=0.5.0
+
+# LLM local (geração de texto) - baixa modelo do Hugging Face
+transformers>=4.44.0
+torch>=2.2.0
+
+# Interface de linha de comando mais amigável (opcional)
+rich>=13.0.0

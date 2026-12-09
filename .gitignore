@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Banco vetorial gerado (não versionar - é reconstruível com scripts/index.py)
+storage/
+
+# Cache de modelos do Hugging Face (se cair dentro do projeto)
+.cache/
+models/
+
+# IDE
+.vscode/
+.idea/
+
+# Sistema
+.DS_Store
+Thumbs.db
