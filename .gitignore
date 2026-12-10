@@ -19,3 +19,6 @@ models/
 # Sistema
 .DS_Store
 Thumbs.db
+
+# Segredos do agente de e-mail
+.env
